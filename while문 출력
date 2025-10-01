@@ -1,0 +1,22 @@
+public class JavaStusy {
+
+    public void access() {
+    
+        // break : 해당 반복문을 빠져나온다.
+
+        for (int i = 1; i <= 100; i++) {
+            System.out.println(i+"회 실행");
+            break;
+        }
+
+        // continue : 해당 반복문을 삐져나와서 다시 조건식으로 분기한다.
+        int hap = 0;
+        for (int i = 1; <= 100; i++) {
+            if (i % 3 == 0) {
+                break;
+            }
+            hap += i;
+        }
+        System.out.println("hap : " + hap);
+    }
+}
